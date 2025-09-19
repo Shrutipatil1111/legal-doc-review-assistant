@@ -1,0 +1,12 @@
+[
+  {
+    "clause_type": "termination",
+    "compliance": "Non-Compliant",
+    "reason": "Missing notice period or duration"
+  },
+  {
+    "clause_type": "dispute_resolution",
+    "compliance": "Needs Review",
+    "reason": "Clause type not recognized or unsupported"
+  }
+]

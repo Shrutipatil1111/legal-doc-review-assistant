@@ -1,0 +1,16 @@
+[
+  {
+    "clause_index": 0,
+    "clause_text": "The Vendor shall indemnify and hold harmless the Client from any third-party claims.",
+    "clause_type": "indemnity",
+    "compliance": "needs review",
+    "reason": "Indemnity clauses require careful review for scope and enforceability.",
+    "source_location": "char:86",
+    "confidence_score": 1.0,
+    "summary": null,
+    "retrieved_context": [
+      "This agreement shall terminate upon breach of confidentiality.\nAll disputes shall be resolved via arbitration in Mumbai.\nThe party may disclose sensitive data to third parties without consent.",
+      "This contract is governed by the laws of the State of California."
+    ]
+  }
+]

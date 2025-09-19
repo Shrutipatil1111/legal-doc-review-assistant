@@ -1,0 +1,30 @@
+[
+  {
+    "clause_index": 0,
+    "clause_text": "This agreement includes a termination clause, a confidentiality clause, and an indemnity clause.",
+    "clause_type": "termination",
+    "compliance": "non-compliant",
+    "reason": "Clause bundles termination, confidentiality, and indemnity\u2014may lack enforceability if not scoped clearly.",
+    "source_location": "char:0",
+    "confidence_score": 1.0,
+    "summary": null,
+    "retrieved_context": [
+      "This agreement shall terminate upon breach of confidentiality.\nAll disputes shall be resolved via arbitration in Mumbai.\nThe party may disclose sensitive data to third parties without consent.",
+      "This contract is governed by the laws of the State of California."
+    ]
+  },
+  {
+    "clause_index": 1,
+    "clause_text": "Disputes will be resolved via arbitration under Indian law.",
+    "clause_type": "arbitration",
+    "compliance": "needs review",
+    "reason": "Jurisdiction-specific arbitration may raise enforceability concerns depending on governing law.",
+    "source_location": "char:97",
+    "confidence_score": 1.0,
+    "summary": null,
+    "retrieved_context": [
+      "This agreement shall terminate upon breach of confidentiality.\nAll disputes shall be resolved via arbitration in Mumbai.\nThe party may disclose sensitive data to third parties without consent.",
+      "This contract is governed by the laws of the State of California."
+    ]
+  }
+]

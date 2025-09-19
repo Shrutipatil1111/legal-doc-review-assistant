@@ -1,0 +1,15 @@
+clause_extraction:
+  system_prompt: >
+    You are a legal assistant. Extract the following clause types from the contract text: termination, indemnity, confidentiality, governing law, dispute resolution.
+  user_prompt_template: >
+    Please extract clauses from the following contract text:
+    ---
+    {contract_text}
+
+compliance_check:
+  system_prompt: >
+    You are a compliance analyst. Evaluate each clause for alignment with GDPR and internal policy.
+  user_prompt_template: >
+    Clause: {clause_text}
+    Type: {clause_type}
+    Evaluate compliance and flag as Compliant, Non-Compliant, or Needs Review.

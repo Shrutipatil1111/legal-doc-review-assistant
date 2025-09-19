@@ -1,0 +1,22 @@
+[
+  {
+    "clause_index": 0,
+    "clause_type": "termination",
+    "clause_text": "This agreement includes a termination clause, a confidentiality clause, and an indemnity clause.",
+    "source_location": "char:0",
+    "confidence_score": 1.0,
+    "compliance": "",
+    "summary": null,
+    "retrieved_context": []
+  },
+  {
+    "clause_index": 1,
+    "clause_type": "dispute_resolution",
+    "clause_text": "Disputes will be resolved via arbitration under Indian law.",
+    "source_location": "char:97",
+    "confidence_score": 1.0,
+    "compliance": "",
+    "summary": null,
+    "retrieved_context": []
+  }
+]

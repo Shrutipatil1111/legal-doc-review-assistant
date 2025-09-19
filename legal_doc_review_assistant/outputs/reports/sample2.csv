@@ -1,0 +1,3 @@
+Index,Type,Text,Location,Confidence,Compliance
+0,termination,"This agreement includes a termination clause, a confidentiality clause, and an indemnity clause.",char:0,1.0,"""non-compliant"""
+1,arbitration,Disputes will be resolved via arbitration under Indian law.,char:97,1.0,"""needs review"""

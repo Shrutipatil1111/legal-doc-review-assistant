@@ -1,0 +1,70 @@
+2025-09-12 12:51:51,840 - INFO - Processing sample1.txt
+2025-09-12 13:02:49,659 - INFO - Processing sample1.txt
+2025-09-12 13:02:49,673 - INFO - Processing sample2.txt
+2025-09-12 13:07:57,462 - INFO - Processing sample1.txt
+2025-09-12 13:07:57,467 - INFO - Processing sample2.txt
+2025-09-12 13:22:46,862 - INFO - Processing sample1.txt
+2025-09-12 13:22:46,867 - INFO - Processing sample2.txt
+2025-09-12 15:37:15,971 - INFO - Processing sample1.txt
+2025-09-12 15:37:15,983 - INFO - Processing sample2.txt
+2025-09-12 15:37:15,996 - INFO - Processing sample_vendor_agreement.txt
+2025-09-12 16:53:04,687 - INFO - Processing sample1.txt
+2025-09-12 16:53:04,723 - INFO - Clause distribution: {}
+2025-09-12 16:53:04,734 - INFO - Processing sample2.txt
+2025-09-12 16:53:04,753 - INFO - Clause distribution: {'termination': 1}
+2025-09-12 16:53:05,252 - INFO - Processing sample_vendor_agreement.txt
+2025-09-12 16:53:05,284 - INFO - Clause distribution: {}
+2025-09-12 19:24:01,698 - INFO - Processing sample1.txt
+2025-09-12 19:24:01,729 - INFO - Clause distribution: {}
+2025-09-12 19:24:01,740 - INFO - Processing sample2.txt
+2025-09-12 19:24:01,754 - INFO - Clause distribution: {'termination': 1}
+2025-09-12 19:24:02,257 - INFO - Processing sample_vendor_agreement.txt
+2025-09-12 19:24:02,285 - INFO - Clause distribution: {}
+2025-09-12 19:28:14,490 - INFO - Processing sample2.txt
+2025-09-12 19:28:14,503 - INFO - Clause distribution: {'termination': 1}
+2025-09-12 19:28:14,792 - INFO - Processing sample_vendor_agreement.txt
+2025-09-12 19:28:14,826 - INFO - Clause distribution: {}
+2025-09-12 19:32:52,252 - INFO - Processing sample2.txt
+2025-09-12 19:32:52,265 - INFO - Clause distribution: {'termination': 1}
+2025-09-12 19:32:52,558 - INFO - Processing sample_vendor_agreement.txt
+2025-09-12 19:32:52,591 - INFO - Clause distribution: {'hold harmless': 1}
+2025-09-12 20:23:10,788 - INFO - Processing sample2.txt
+2025-09-12 20:23:10,820 - INFO - Clause distribution: {'termination': 1, 'dispute_resolution': 1}
+2025-09-12 20:23:11,370 - INFO - Processing sample_vendor_agreement.txt
+2025-09-12 20:23:11,413 - INFO - Clause distribution: {'indemnity': 1}
+2025-09-12 22:32:28,789 - INFO - Processing sample2.txt
+2025-09-12 22:32:28,803 - INFO - Clause distribution: {'termination': 1, 'dispute_resolution': 1}
+2025-09-12 22:32:30,245 - INFO - Processing sample_vendor_agreement.txt
+2025-09-12 22:32:30,298 - INFO - Clause distribution: {'indemnity': 1}
+2025-09-13 13:41:33,274 - INFO - \U0001f50d Processing file: sample2.txt
+2025-09-13 13:42:01,156 - INFO - \U0001f50d Processing file: sample_vendor_agreement.txt
+2025-09-13 15:26:45,494 - INFO - \U0001f50d Processing file: sample2.txt
+2025-09-13 15:26:56,441 - INFO - \U0001f50d Processing file: sample_vendor_agreement.txt
+2025-09-14 19:03:16,900 - INFO - \U0001f50d Processing file: sample2.txt
+2025-09-14 19:03:30,763 - INFO - \U0001f50d Processing file: sample_vendor_agreement.txt
+2025-09-15 00:37:53,856 - INFO - Use pytorch device_name: cpu
+2025-09-15 00:37:53,856 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-15 00:37:59,517 - INFO - Loading faiss with AVX512 support.
+2025-09-15 00:37:59,517 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-15 00:37:59,517 - INFO - Loading faiss with AVX2 support.
+2025-09-15 00:37:59,580 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-15 00:37:59,590 - INFO - \U0001f50d Processing file: sample2.txt
+2025-09-15 01:01:38,662 - INFO - Use pytorch device_name: cpu
+2025-09-15 01:01:38,663 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-15 01:01:43,625 - INFO - Loading faiss with AVX512 support.
+2025-09-15 01:01:43,626 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-15 01:01:43,626 - INFO - Loading faiss with AVX2 support.
+2025-09-15 01:01:43,689 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-15 01:01:43,698 - INFO - \U0001f50d Processing file: sample2.txt
+2025-09-15 01:01:52,159 - INFO - \U0001f50d Processing file: sample_vendor_agreement.txt
+2025-09-15 01:05:06,670 - INFO - Use pytorch device_name: cpu
+2025-09-15 01:05:06,671 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-15 01:05:11,751 - INFO - Loading faiss with AVX512 support.
+2025-09-15 01:05:11,751 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-15 01:05:11,751 - INFO - Loading faiss with AVX2 support.
+2025-09-15 01:05:11,811 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-15 01:05:11,822 - INFO - \U0001f50d Processing file: sample2.txt
+2025-09-15 01:05:18,383 - INFO - \U0001f50d Processing file: sample_vendor_agreement.txt

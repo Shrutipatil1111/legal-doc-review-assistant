@@ -1,0 +1,11 @@
+{
+  "labels": [
+    "needs review",
+    "non-compliant"
+  ],
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "total_gold": 2,
+  "total_predicted": 2
+}
